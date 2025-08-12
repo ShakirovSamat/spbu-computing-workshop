@@ -42,7 +42,7 @@ def cond_a(matrix):
         a_n = A[i]
         c_n = inv_A[:, i]
         cur_cond = numpy.linalg.norm(a_n) * numpy.linalg.norm(c_n)
-        ond = max(cur_cond, cond) 
+        cond = max(cur_cond, cond) 
     return cond
 
 def create_random_matrix(rows: int, columns: int = None):
